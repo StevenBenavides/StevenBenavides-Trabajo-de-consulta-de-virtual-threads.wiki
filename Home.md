@@ -46,6 +46,7 @@ Ventajas:
 * Simplificación del Código Concurrente: El modelo de programación con Virtual Threads sigue siendo muy parecido al de los hilos tradicionales, lo que facilita la migración y el aprendizaje para los desarrolladores de Java.
 
 * Mejor Rendimiento en Operaciones Bloqueantes: Son ideales para tareas que implican mucha espera (como llamadas a bases de datos, APIs externas o redes) porque el Carrier Thread puede cambiar a otro Virtual Thread mientras uno espera.
+
 Desventajas:
 
 * No Reemplazan Hilos Tradicionales para Tareas Intensivas en CPU: Si tu tarea es pura computación y no implica esperas, los Virtual Threads no ofrecerán una ventaja significativa sobre los hilos tradicionales, ya que el cuello de botella sería el procesador, no los recursos del hilo.
