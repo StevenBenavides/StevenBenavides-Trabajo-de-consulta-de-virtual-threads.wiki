@@ -6,12 +6,12 @@ Welcome to the StevenBenavides-Trabajo-de-consulta-de-virtual-threads wiki!
 Este trabajo de consulta tiene como objetivo general explorar y profundizar el modelo de virtual threads introducido en Java, comprendiendo su arquitectura, beneficios, limitaciones y reflexionando su evolución futura.
 
 1. ¿Qué son los Virtual Threads?
+
 Imagina que quieres realizar muchas tareas al mismo tiempo en un programa Java. Tradicionalmente, Java usa "hilos" (threads) para esto. Piensa en cada hilo como un obrero que realiza una tarea. Los "hilos tradicionales" son como obreros que necesitan muchos recursos (espacio en la memoria y atención del sistema operativo). Esto significa que solo puedes tener un número limitado de obreros (10,000 hilos tradicionales gestionados por el OS) antes de que tu programa se vuelva lento o se quede sin recursos.
 
 Los "Virtual Threads" son una nueva forma de manejar estas tareas. Son como "obreros muy ligeros" que casi no necesitan recursos (Low MB). Esto permite que puedas tener muchísimos más obreros sin que tu programa se ralentice. La idea principal es que los Virtual Threads permiten una gran escalabilidad, lo que significa que tu programa puede manejar muchas más tareas concurrentemente.
 
 2. Conceptos Fundamentales:
-El trabajo escrito debe incluir una explicación general de los virtual threads, los conceptos fundamentales de la propuesta, tales como: Carrier threads vs virtual threads, bloque y escalabilidad, cambios o extensiones para crear y gestionar virtual threads y una breve mención al concepto structured concurrency.
 
 Carrier Threads vs. Virtual Threads:
 
@@ -66,3 +66,10 @@ Los Virtual Threads son perfectos para aplicaciones que manejan una gran cantida
 
 En mi opinión, con los Virtual Threads, Java permite a los desarrolladores escribir código concurrente de una manera más tradicional y secuencial, pero con los beneficios de escalabilidad de los modelos asíncronos. Esto democratizará la capacidad de construir sistemas de alto rendimiento y facilitará a muchos desarrolladores la creación de aplicaciones más eficientes sin una curva de aprendizaje pronunciada.
 
+### Fuentes Bibliograficas
+
+https://medium.com/@disciullovincenzo/understanding-java-threads-traditional-vs-virtual-threads-4cd89264b27b 
+
+https://blog.kairosds.com/hilos-virtuales-vs-hilos-tradicionales-un-analisis-de-rendimiento-en-java-21/
+
+Nota: Se uso la IA Gemini para analizar las fuentes y hacer las preguntas correspondientes para una mejor comprensión de la información.
